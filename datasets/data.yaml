@@ -1,0 +1,24 @@
+# data.yaml for your grocery YOLO12 training
+
+path: /content/drive/MyDrive/vision_grocery_list/datasets/
+
+train: images/train
+val: images/val
+# test: images/test   # only if you create it
+
+nc: 13
+
+names:
+  0: "Tomato Ketchup"
+  1: "Nutella"
+  2: "Jam"
+  3: "Honey"
+  4: "Choco Spread"
+  5: "Penut Butter"
+  6: "Maggi"
+  7: "Noodles"
+  8: "Ramen"
+  9: "Muesli"
+  10: "Chocos"
+  11: "Corn Flakes"
+  12: "Tea packet"
